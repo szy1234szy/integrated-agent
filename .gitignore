@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pyright/
+.agently/
+.DS_Store
+
+workspace/
+logs/
+load_test_results/
+
+*.log
+*.tmp
